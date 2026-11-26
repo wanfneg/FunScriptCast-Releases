@@ -1,19 +1,3 @@
-# FunScriptCast
-
-本项目由我个人借助 AI 工具开发。个人精力的付出、AI 工具的使用都有成本，而项目**免费**提供给大家使用。
-
-欢迎大家体验，并提出 **BUG 反馈、功能需求、优化建议**。也欢迎大家投喂白饭给大肥鱼，助力项目开发。
-
-<p align="center">
-  <img src="docs/sponsor/sponsor_wechat.jpg" alt="微信支付" width="270">
-  &nbsp;&nbsp;&nbsp;
-  <img src="docs/sponsor/sponsor_alipay.jpg" alt="支付宝支付" width="270">
-</p>
-
-**沟通渠道**：QQ `2831691505`
-
----
-
 安卓端**互动播放器与设备控制器**：通过蓝牙连接 ServeU / Vorze 设备，既可与 **HereSphere / DeoVR** 联动、为头显正在播放的视频自动加载并同步 `.funscript` 脚本，也内置了支持 **本地 / WebDAV / DLNA / SMB** 的播放器、**24 种中文预设动作模式**、**AI 实时中文字幕**与**手机蓝牙遥控器**。
 
 | 资源 | 链接 |
